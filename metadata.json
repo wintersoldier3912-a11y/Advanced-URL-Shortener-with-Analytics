@@ -1,0 +1,5 @@
+{
+  "name": "SnapLink Analytics",
+  "description": "An advanced, AI-powered URL shortening service featuring real-time analytics, predictive alias generation via Gemini, and comprehensive campaign tracking.",
+  "requestFramePermissions": []
+}
